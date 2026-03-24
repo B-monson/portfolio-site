@@ -24,6 +24,21 @@ const experience = [
       'Cross-functional Collaboration',
     ],
   },
+  {
+    role: 'UX Designer — Freelance',
+    company: 'Utah Rural Electric Cooperative Association',
+    period: '2021',
+    current: false,
+    description:
+      'Took a complex voting simulator through the full UX design process — from initial wireframes and mockups to surface composition and a fully interactive prototype. The core challenge was making a technically complex flow feel intuitive and frictionless for end users. The prototype was approved by the client and handed off for launch.',
+    highlights: [
+      'UX Design',
+      'Wireframing',
+      'Prototyping',
+      'Interaction Design',
+      'Client Handoff',
+    ],
+  },
 ]
 
 export function Experience() {
