@@ -75,10 +75,9 @@ export function Projects() {
 
               {/* Screenshot viewport */}
               <div className="relative overflow-hidden" style={{ height: '440px' }}>
-                {/* Desktop screenshot: background-image lets us precisely pan/crop.
-                    background-size 'auto 130%' = height 130% of container (571px),
-                    proportional width = 571 × (2030/1431) = 810px.
-                    background-position shifts down 6% to skip macOS browser chrome. */}
+                {/* Desktop screenshot: bg-size 'auto 130%' = 572px tall bg.
+                    Y=38% skips the ~130px of macOS+Chrome chrome at the top
+                    (38% × (572-440)=132px free space = 50px offset ≈ 126px original). */}
                 <div
                   aria-label="CartClinic audit results — desktop view"
                   className="absolute inset-0"
@@ -86,7 +85,7 @@ export function Projects() {
                     backgroundImage: 'url("/images/cartclinic-desktop.png")',
                     backgroundSize: 'auto 130%',
                     backgroundRepeat: 'no-repeat',
-                    backgroundPosition: 'center 6%',
+                    backgroundPosition: 'center 50%',
                   }}
                 />
 
@@ -106,7 +105,7 @@ export function Projects() {
                     backgroundImage: 'url("/images/cartclinic-desktop.png")',
                     backgroundSize: 'auto 350%',
                     backgroundRepeat: 'no-repeat',
-                    backgroundPosition: '28% 28%',
+                    backgroundPosition: '28% 35%',
                   }}
                 />
               </div>

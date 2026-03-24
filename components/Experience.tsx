@@ -9,7 +9,7 @@ const experience = [
     highlights: ['Next.js', 'TypeScript', 'Product Design', 'Shopify API', 'UX Research'],
   },
   {
-    role: 'Level 2 Implementation Specialist',
+    role: 'Level 2 Implementation Engineer',
     company: 'Order Protection',
     period: '2023 — 2026',
     current: false,
