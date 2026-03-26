@@ -105,7 +105,7 @@ export function Projects() {
                     backgroundImage: 'url("/images/cartclinic-desktop.png")',
                     backgroundSize: 'auto 350%',
                     backgroundRepeat: 'no-repeat',
-                    backgroundPosition: '28% 35%',
+                    backgroundPosition: '36% 30%',
                   }}
                 />
               </div>
