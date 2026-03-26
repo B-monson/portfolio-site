@@ -92,20 +92,18 @@ export function Projects() {
                 {/* Bottom fade */}
                 <div className="absolute bottom-0 left-0 right-0 h-40 bg-gradient-to-t from-zinc-950 to-transparent" />
 
-                {/* Mobile inset — zooms into the health-score section of the desktop
-                    screenshot for a clean "phone view" without DevTools chrome.
-                    background-size 'auto 350%' zooms in ~2.7×; position targets
-                    the score card area (upper-center of the page content). */}
+                {/* Mobile inset — clean app screenshot, no browser chrome.
+                    Zooms into the health-score card in the upper-left of the page. */}
                 <div
                   aria-label="CartClinic audit results — mobile view"
                   className="absolute bottom-6 right-6 md:right-10 border border-zinc-700 shadow-2xl rounded-sm"
                   style={{
                     width: '110px',
                     aspectRatio: '390 / 844',
-                    backgroundImage: 'url("/images/cartclinic-desktop.png")',
+                    backgroundImage: 'url("/images/cartclinic-app.png")',
                     backgroundSize: 'auto 350%',
                     backgroundRepeat: 'no-repeat',
-                    backgroundPosition: '36% 30%',
+                    backgroundPosition: '5% 22%',
                   }}
                 />
               </div>
